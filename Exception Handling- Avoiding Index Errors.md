@@ -25,8 +25,6 @@ except IndexError:
 
 ## Output
 
-![Question-4 Output](screenshots/Question-4-output.png)
-
 ```text
 You're out of list range
 ```

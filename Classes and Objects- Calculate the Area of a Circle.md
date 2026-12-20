@@ -29,8 +29,6 @@ obj.mech(radius)
 
 ## Output
 
-![Question-1 Output](screenshots/Question-1-output.png)
-
 ```text
 Enter the radius of the circle: 7
 Area of the circle with radius 7.0 is: 153.94

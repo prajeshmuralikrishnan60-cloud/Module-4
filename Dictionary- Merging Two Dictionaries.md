@@ -29,8 +29,6 @@ print("Merged Dictionary:", merged_dict)
 
 ## Output
 
-![Question-2 Output](screenshots/Question-2-output.png)
-
 ```text
 Dictionary 1: {'a': 1, 'b': 2}
 Dictionary 2: {'b': 3, 'c': 4}

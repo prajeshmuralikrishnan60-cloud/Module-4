@@ -28,8 +28,6 @@ print("Number of lines not starting with 'T':", count)
 
 ## Output
 
-![Question-5 Output](screenshots/Question-5-output.png)
-
 ```text
 Number of lines not starting with 'T': 4
 ```

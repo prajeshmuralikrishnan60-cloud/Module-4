@@ -51,8 +51,6 @@ print("Sorted by Values:", sorted_by_values)
 
 ## Output
 
-![Question-3 Output](screenshots/Question-3-output.png)
-
 ```text
 Original Dictionary: {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'cherry': 'crimson'}
 Sorted by Keys: {'apple': 'red', 'banana': 'yellow', 'cherry': 'crimson', 'grape': 'purple'}
